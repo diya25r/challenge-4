@@ -29,16 +29,19 @@ Fill out the following table after completing both versions:
 | **Editability** | Hard to modify — logic spread across multiple files | Easy to update — clear structure and simple state logic | Pair better |
 
 ## When I Would Use Each Tool
+Vibe Tool:
+I would use the vibe tool when I want to quickly generate a working application or prototype without worrying too much about structure. It is useful for getting ideas implemented fast and understanding the overall flow.
 
-- 
-- 
+Pair Tool:
+I would use the pair tool when I want better control over the code, proper structure, and deeper understanding. It helps in debugging, learning concepts, and writing cleaner, production-ready code.
+
 
 ## Tools Used
 
-- **Vibe tool used:** 
-- **Pair tool used:** 
+- **Vibe tool used:** Used to quickly generate the initial version of the task manager app and understand the basic functionality.
+- **Pair tool used:** Used to manually build and refine the app in VS Code, fix errors, and improve code structure and logic.
 
 ## How to Submit
 
-1. **PR Link:** [Insert your Pull Request link here]
+1. **PR Link:** [https://github.com/diya25r/challenge-4]
 2. **Video Link:** [Insert your Loom or recorded demo link here]
